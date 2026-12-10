@@ -1,0 +1,13 @@
+{
+  "site": "akashayogaacademy",
+  "industry": "yoga-school",
+  "style": { "primary": "#60 Typography-First", "supporting": ["#33 Organic / Biomorphic"], "layout": ["#28 Bento Editorial", "#64 Full-Bleed Image"], "interaction": ["#73 Morphing UI", "#72 Scroll-Triggered Animation"] },
+  "fonts": ["Montserrat"],
+  "palette": ["#ed5829", "#75c8ae"],
+  "hero": "rice-field video full-bleed, white lotus emblem with an orange ring drawn around it, wide-tracked light uppercase title, mint offer strip inside the hero base",
+  "sections": ["video hero with emblem ring", "circle-to-arch morphing portrait + accreditation badges", "4x2 course mosaic with tall 200-hour tile", "full-bleed split: journey path with drawn line beside graduation photo", "teacher switcher with ringed portrait on sand", "crossfading testimonial photo band + rating chips + featured-in marquee", "questions accordion + brochure card", "contact split + compact ink footer"],
+  "motifs": ["open circle arc from the logo emblem", "faint lotus field from the original site"],
+  "components": ["EmblemRing", "ArchMorph", "CourseMosaic", "TeacherSwitcher", "QuoteCrossfade", "LogoMarquee"],
+  "header": "sticky ivory, emblem + wordmark left, menu right, orange enroll button",
+  "footer": "compact ink footer, two rows"
+}
